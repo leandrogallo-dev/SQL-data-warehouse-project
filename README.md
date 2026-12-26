@@ -1,7 +1,6 @@
 
 # Data Warehouse and Analytics Project
 
-Welcome to the **Data Warehouse and Analytics Project** repository! 🚀  
 This project demonstrates the design and implementation of a **modern data warehouse solution**, from raw data ingestion to analytical insights.
 
 The goal of this project is to showcase **data engineering and analytics skills** by building a complete pipeline including:
